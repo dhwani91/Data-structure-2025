@@ -1,0 +1,189 @@
+/* =========================================================
+   ProductList.css — Product List + Shopping Cart Styles
+   ========================================================= */
+
+/* ---------------------------------------------------------
+   1. Main Wrapper
+   --------------------------------------------------------- */
+.product-list-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 16px;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #202124;
+  box-sizing: border-box;
+}
+
+/* ---------------------------------------------------------
+   2. Cart Summary Bar
+   --------------------------------------------------------- */
+.cart-summary {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: #1a73e8;
+  color: #ffffff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  box-shadow: 0 2px 8px rgba(26, 115, 232, 0.3);
+}
+
+/* ---------------------------------------------------------
+   3. Products Grid
+   --------------------------------------------------------- */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 600px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------------------------------------------------------
+   4. Product Card
+   --------------------------------------------------------- */
+.product-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1), 0 2px 8px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e8eaed;
+  box-sizing: border-box;
+  transition: box-shadow 0.15s ease;
+}
+
+.product-card:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.14), 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* ---------------------------------------------------------
+   5. Product Name
+   --------------------------------------------------------- */
+.product-name {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* ---------------------------------------------------------
+   6. Product Price
+   --------------------------------------------------------- */
+.product-price {
+  color: #1a73e8;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* ---------------------------------------------------------
+   7. Product Availability
+   --------------------------------------------------------- */
+.product-availability {
+  font-size: 0.8rem;
+  color: #80868b;
+  margin: 0;
+}
+
+/* ---------------------------------------------------------
+   8. Add to Cart Button
+   --------------------------------------------------------- */
+.btn-add {
+  align-self: flex-start;
+  background-color: #34a853;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: auto;
+}
+
+.btn-add:hover {
+  background-color: #2d9248;
+}
+
+.btn-add:active {
+  background-color: #267d3f;
+}
+
+/* ---------------------------------------------------------
+   9. Cart Controls
+   --------------------------------------------------------- */
+.cart-controls {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+}
+
+/* ---------------------------------------------------------
+   10. Quantity Inc/Dec Buttons
+   --------------------------------------------------------- */
+.btn-qty {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  background-color: #e8eaed;
+  color: #202124;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.btn-qty:hover {
+  background-color: #dadce0;
+}
+
+.btn-qty:active {
+  background-color: #cdd0d5;
+}
+
+/* ---------------------------------------------------------
+   11. Disabled Quantity Button
+   --------------------------------------------------------- */
+.btn-qty:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.btn-qty:disabled:hover {
+  background-color: #e8eaed;
+}
+
+/* ---------------------------------------------------------
+   12. Quantity Display
+   --------------------------------------------------------- */
+.quantity-display {
+  min-width: 32px;
+  text-align: center;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #202124;
+}
+
+/* ---------------------------------------------------------
+   13. In-Cart Card Highlight
+   --------------------------------------------------------- */
+.product-card.in-cart {
+  border-left: 3px solid #34a853;
+}
